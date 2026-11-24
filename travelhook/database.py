@@ -548,7 +548,7 @@ class Trip:
         station_id = self.status["fromStation"]["uic"]
         mode = self.status["backend"]["type"]
         backend = self.status["backend"]["name"]
-        if mode == "IRIS-TTS" and backend == "DB":
+        if mode == "IRIS-TTS":
             # iris-tts: only german trains, should all be in ÖBB hafas
             mode = "HAFAS"
             backend = "ÖBB"
