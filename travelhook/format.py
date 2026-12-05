@@ -324,7 +324,8 @@ def get_display(bot, status):
         
         if type == "RT":
             type = "STR"
-            line = f"RT{line}"
+            if not line.startswith("RT"):
+                line = f"RT{line}"
 
         # account for "ME RE2" instead of "RE 2"
         if line and (type.casefold() not in all_types or not type):
