@@ -160,7 +160,17 @@ match_data = {
         {"lengthOverBuffers": 16.97, "capacitySecondClass": 64},
         {"lengthOverBuffers": 23.38, "capacitySecondClass": 60},
     ],
-    "4110 DB KISS": [
+    "4010 ex-DB KISS": [
+        {
+            "lengthOverBuffers": 25.36,
+            "capacityFirstClass": 60
+        },
+        {"lengthOverBuffers": 24.82, "capacitySecondClass": 81},
+        {"lengthOverBuffers": 24.82, "capacitySecondClass": 79},
+        {"lengthOverBuffers": 24.82, "capacitySecondClass": 93},
+        {"lengthOverBuffers": 25.36, "capacitySecondClass": 71},
+    ],
+    "4110 ex-DB KISS": [
         {
             "lengthOverBuffers": 25.36,
             "capacityFirstClass": 28,
