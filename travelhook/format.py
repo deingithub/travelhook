@@ -342,7 +342,7 @@ def get_display(bot, status):
             type = "coach"
             line = "Intercitybus"
         if get_network(status) == "RNV":
-            if not type or type == "Stadtbahn":
+            if not type or type in ("Stadtbahn", "Straßenbahn", "TRAM", "STB", "RNV"):
                 type = "STR"
             line = line.removeprefix("RNV ")
             if line in ("8X", "9X"):
